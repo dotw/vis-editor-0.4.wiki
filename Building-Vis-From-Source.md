@@ -5,7 +5,7 @@ Prerequisites:
 
 Clone repository:
 ```
-git clone https://github.com/kotcrab/vis-editor vis-editor
+git clone https://github.com/kotcrab/vis-editor-0.4 vis-editor
 ```
 
 ## VisUI only mode
